@@ -43,12 +43,10 @@ def build(qr_path, brand, color, subtitle, out_name):
     f2 = font(FONT, 17)
     f3 = font(FONT, 14)
     t1 = '扫一扫，请作者喝杯咖啡'
-    t2 = '（真的只是请喝咖啡）'
     t3 = '本站全部内容免费 · 打赏纯属心意'
     for text, f, y, c in [
-        (t1, f1, 632, '#1f2937'),
-        (t2, f2, 668, '#64748b'),
-        (t3, f3, 730, '#94a3b8'),
+        (t1, f1, 648, '#1f2937'),
+        (t3, f3, 692, '#94a3b8'),
     ]:
         w = d.textlength(text, font=f)
         d.text(((W - w) / 2, y), text, font=f, fill=c)
