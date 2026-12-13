@@ -11,6 +11,8 @@ const totalPages = sections.reduce(
 const quick = [
   { icon: '🗂', title: '全站目录', desc: '所有页面一张树图', link: '/toc' },
   { icon: '📄', title: '论文清单', desc: '10 篇，标注推荐指数', link: '/papers/' },
+  { icon: '🏆', title: '模型榜单', desc: '权威站点与选型法', link: '/ai/models' },
+  { icon: '🔎', title: '挑论文', desc: '去哪儿找、怎么筛', link: '/papers/explore' },
   { icon: '📚', title: '资料库', desc: '书单、工具、常用站点', link: '/resources/' },
   { icon: '☕', title: '打赏说明', desc: '其实全站免费', link: '/about/donate' }
 ]
@@ -22,7 +24,6 @@ const quick = [
       <div><b>{{ totalPages }}</b><span>篇文章</span></div>
       <div><b>{{ papers.length }}</b><span>篇论文精读</span></div>
       <div><b>4</b><span>大板块</span></div>
-      <div><b>0 元</b><span>永久免费</span></div>
     </div>
 
     <div class="home-block-head">
@@ -188,7 +189,7 @@ const quick = [
 }
 .home-stat {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin: 0 0 10px;
   padding: 18px;

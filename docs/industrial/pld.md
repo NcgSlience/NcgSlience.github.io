@@ -95,6 +95,129 @@ endmodule
 - 复位释放不同步，上电瞬间状态乱
 - 不做时序分析就上板，实验室能跑，现场温度一变就挂
 
+## 两个能跑的小模块
+
+### UART 发送
+
+50MHz 时钟、115200 波特率，分频系数 $DIV=50\times10^6/115200=434$，每比特占 434 个时钟（8.68μs）。一帧 10 位：1 起始 + 8 数据（低位先发）+ 1 停止。
+
+```verilog
+module uart_tx #(
+    parameter CLK_HZ = 50_000_000,
+    parameter BAUD   = 115_200
+)(
+    input  wire       clk,
+    input  wire       rst_n,
+    input  wire       tx_start,
+    input  wire [7:0] tx_data,
+    output reg        tx,
+    output reg        busy
+);
+    localparam integer DIV = CLK_HZ / BAUD;   // 434
+
+    reg [15:0] cnt;
+    reg [3:0]  bit_i;
+    reg [9:0]  shifter;                        // {停止, 数据[7:0], 起始}
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            tx <= 1'b1; busy <= 1'b0; cnt <= 0; bit_i <= 0; shifter <= 10'h3FF;
+        end else if (!busy) begin
+            if (tx_start) begin
+                shifter <= {1'b1, tx_data, 1'b0};
+                busy    <= 1'b1;
+                cnt     <= 0;
+                bit_i   <= 0;
+                tx      <= 1'b0;               // 起始位先拉低
+            end
+        end else if (cnt == DIV - 1) begin
+            cnt <= 0;
+            if (bit_i == 4'd9) begin
+                busy <= 1'b0;
+                tx   <= 1'b1;                  // 停止位结束，回空闲高
+            end else begin
+                bit_i   <= bit_i + 1'b1;
+                shifter <= {1'b1, shifter[9:1]};   // 右移，低位先出
+                tx      <= shifter[1];
+            end
+        end else begin
+            cnt <= cnt + 1'b1;
+        end
+    end
+endmodule
+```
+
+注意 `DIV` 是整数除，50MHz 下误差 0.008%，可以忽略；换 25MHz 时钟时这行会自动跟着变。实际还常加一个 16 字节的发送 FIFO——两个字节连着来时如果不管 `busy`，上一帧会被直接冲掉，串口助手上看到的就是乱码。
+
+### 按键消抖
+
+机械按键抖动 5~20ms，取 10ms 稳定判定。50MHz 下计数 500000 次，需要 19 位以上，用 20 位寄存器。
+
+```verilog
+module debounce #(parameter CNT_MAX = 500_000) (
+    input  wire clk,
+    input  wire rst_n,
+    input  wire key_in,
+    output reg  key_out
+);
+    reg [1:0]  sync;            // 两级同步，防亚稳态
+    reg [19:0] cnt;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            sync <= 2'b11; cnt <= 0; key_out <= 1'b0;
+        end else begin
+            sync <= {sync[0], key_in};
+            if (sync[1] != key_out) begin
+                if (cnt == CNT_MAX - 1) begin
+                    cnt <= 0; key_out <= sync[1];   // 稳定 10ms 才认
+                end else cnt <= cnt + 1'b1;
+            end else begin
+                cnt <= 0;                           // 抖回去就清零重来
+            end
+        end
+    end
+endmodule
+```
+
+两级同步器是必须的：`key_in` 是异步信号，直接进状态机迟早出亚稳态。
+
+## 时序约束怎么写
+
+Vivado 里一段最小可用的 SDC：
+
+```tcl
+create_clock -name clk_50m -period 20.000 [get_ports clk]
+derive_pll_clocks
+derive_clock_uncertainty
+
+set_input_delay  -clock clk_50m -max 6.0 [get_ports uart_rx]
+set_input_delay  -clock clk_50m -min 1.0 [get_ports uart_rx]
+set_output_delay -clock clk_50m -max 4.0 [get_ports {pwm_out[*]}]
+set_false_path   -from [get_ports key_in]
+```
+
+`create_clock -period 20.000` 就是声明一个 50MHz 的时钟源。`set_input_delay` 描述外部器件的行为：相对于时钟沿，数据最多晚 6ns 稳定（约束 setup），最早 1ns 就变（约束 hold）。这两个数来自外部器件的 Tco 和板上走线延迟，不写的话工具按 0 处理，实际板子跑起来就随机出错。`set_output_delay` 同理，描述下游芯片对数据的建立/保持要求。
+
+`set_false_path` 用于确实不需要时序检查的路径——比如按键这种慢速异步输入，但它**不能替代两级同步器**，只是不让工具白费力气。约束写完必须看时序报告：WNS 为正是底线，留 10%~20% 余量更稳。50MHz 的设计 WNS 通常有 3~8ns，若只剩 0.2ns，说明组合逻辑链太长，该插寄存器了。
+
+## FPGA 与 MCU 怎么选
+
+| 维度 | MCU / DSP | FPGA |
+| --- | --- | --- |
+| 响应延迟 | μs 级，看中断嵌套 | 2~20ns，几个时钟 |
+| 抖动 | 中断延迟有不确定量 | 确定性，<1 个时钟 |
+| 并行度 | 顺序执行，靠分时 | 真并行，几十路互不影响 |
+| 单位成本 | 几十元 | 几十到几百元 |
+| 开发周期 | 短，C 生态成熟 | 长，2~4 倍工作量 |
+| 适合 | 逻辑控制、通信、HMI | 多轴脉冲、高速采样、图像 |
+
+判断标准可以简化成两句话：任务不超过两个、延迟要求宽于 10μs，用 MCU；要 8 路以上同步脉冲，或延迟必须压到 1μs 以内，用 FPGA。两样都占的场合就分工——FPGA 管脉冲和采样，MCU 跑界面和通信，中间用 SPI 或双口 RAM 交换数据。
+
+成本要按整板算：一块入门 FPGA 板 200 元上下，同档 DSP 开发板 80 元；但 8 路脉冲发生、4 路编码器计数这些外设，DSP 侧往往还要加扩展芯片，差价经常被抵消掉。真正拉开差距的是开发周期。
+
+现场经验：不要拿 FPGA 做"带界面的主控"。菜单、参数存储、Modbus 握手这些用 C 写一晚上就好，用 Verilog 写状态机要一周，还容易漏分支。让 FPGA 只干它擅长的高速并行部分。
+
 ## 速记
 
 - FPGA = LUT + 寄存器 + 布线，靠配置而不是指令

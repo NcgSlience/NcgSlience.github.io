@@ -44,4 +44,16 @@ description: 十篇奠基论文，摘要中英对照，讲方法也讲我的判�
 
 ## 找不到想看的？
 
-可以按 `Ctrl K` 搜关键词，或者去 [全站目录](/toc) 看看。想让我加某篇，在 [打赏与鸣谢](/about/donate) 页面留言就行。
+- **想自己挑论文**：看 [去哪儿挑论文](/papers/explore)，里面有 arXiv、Papers with Code、Semantic Scholar、OpenReview 等权威入口，以及 15 篇我准备读的清单（带链接）
+- **想按关键词搜本站**：按 `Ctrl K`，或者去 [全站目录](/toc)
+- **想让我拆某篇**：在 [打赏与鸣谢](/about/donate) 页面留言，我按上面的模板写精读页
+
+## 阅读顺序建议
+
+| 你的目标 | 建议顺序 |
+| --- | --- |
+| 搞懂大模型底座 | Attention → GPT-3 → InstructGPT |
+| 做 RAG 应用 | RAG → Self-RAG → [RAG 实战](/ai/rag) |
+| 做 Agent | ReAct → Toolformer → Reflexion → [Agent 板块](/agent/) |
+| 做多智能体 | AutoGen → MetaGPT → [多智能体](/agent/multi) |
+| 工业方向 | [工业 AI](/ai/industrial) → [两个落地案例](/ai/case-vision) |

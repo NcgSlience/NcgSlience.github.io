@@ -46,10 +46,18 @@ export const aiSidebar = [
       { text: '提示工程', link: '/ai/prompt' },
       { text: 'RAG 检索增强', link: '/ai/rag' },
       { text: '微调与对齐', link: '/ai/finetune' },
-      { text: '推理与部署', link: '/ai/deploy' }
+      { text: '推理与部署', link: '/ai/deploy' },
+      { text: '模型对比与榜单', link: '/ai/models' }
     ]
   },
-  { text: '应用', items: [{ text: '工业 AI', link: '/ai/industrial' }] }
+  {
+    text: '应用',
+    items: [
+      { text: '工业 AI', link: '/ai/industrial' },
+      { text: '案例：视觉质检', link: '/ai/case-vision' },
+      { text: '案例：预测性维护', link: '/ai/case-maintenance' }
+    ]
+  }
 ]
 
 export const agentSidebar = [
@@ -69,6 +77,7 @@ export const agentSidebar = [
       { text: '多智能体', link: '/agent/multi' },
       { text: '协议与生态（MCP）', link: '/agent/protocol' },
       { text: '评测与安全', link: '/agent/eval' },
+      { text: '评测实操：30 条用例', link: '/agent/eval-practice' },
       { text: '工程化落地', link: '/agent/engineering' }
     ]
   }
@@ -106,7 +115,13 @@ export const papersSidebar = [
       { text: 'MetaGPT：元编程协作', link: '/papers/metagpt' }
     ]
   },
-  { text: '工具', items: [{ text: '术语表（中英对照）', link: '/papers/glossary' }] }
+  {
+    text: '工具',
+    items: [
+      { text: '去哪儿挑论文', link: '/papers/explore' },
+      { text: '术语表（中英对照）', link: '/papers/glossary' }
+    ]
+  }
 ]
 
 export const resourcesSidebar = [
