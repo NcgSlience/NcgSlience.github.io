@@ -34,7 +34,7 @@ description: 这是一个什么样的站，为什么做，怎么更新
 | 搜索 | 内置本地索引（minisearch），离线可用 |
 | 双语 | 自定义 `::: en` / `::: zh` 容器 + 三态切换 |
 | 部署 | GitHub Actions → GitHub Pages |
-| 打赏 | 自绘二维码（内容是个玩笑，见[打赏页](/about/donate)） |
+| 打赏 | 微信 / 支付宝赞赏码（见[打赏页](/about/donate)） |
 
 ## 更新节奏
 

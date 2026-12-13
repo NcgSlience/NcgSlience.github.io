@@ -65,7 +65,7 @@ onBeforeUnmount(() => {
             :alt="`${t.label}收款码`"
             class="donate-qr"
           />
-          <p class="donate-hint">扫码有惊喜 —— 真的只是惊喜。</p>
+          <p class="donate-hint">{{ tab === 'wechat' ? '微信扫一扫' : '支付宝扫一扫' }}</p>
         </div>
 
         <div class="donate-foot">
