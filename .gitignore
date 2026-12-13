@@ -1,0 +1,11 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+.npm-cache/
+tools/qr-*.png
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.vitepress-cache/

@@ -1,0 +1,115 @@
+import { defineConfig } from 'vitepress'
+import container from 'markdown-it-container'
+import {
+  nav,
+  industrialSidebar,
+  aiSidebar,
+  agentSidebar,
+  papersSidebar,
+  resourcesSidebar,
+  aboutSidebar
+} from './data/nav'
+
+const SITE = 'https://ncgslience.github.io'
+
+export default defineConfig({
+  lang: 'zh-CN',
+  title: '无名的知识宝库',
+  titleTemplate: ':title | 无名的知识宝库',
+  description: '工业自动化 · AI · Agent · 论文精读，一个能查、能读、能跳转的个人知识库',
+  base: '/',
+  cleanUrls: false,
+  lastUpdated: true,
+  head: [
+    ['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'apple-touch-icon', href: '/favicon.svg' }],
+    ['meta', { name: 'theme-color', content: '#2563eb' }],
+    ['meta', { name: 'author', content: '无名' }],
+    ['meta', { name: 'keywords', content: '工业自动化,PLC,供电技术,电力拖动,AI,深度学习,大模型,Agent,智能体,论文精读' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: '无名的知识宝库' }],
+    ['meta', { property: 'og:title', content: '无名的知识宝库 · 工业自动化 / AI / Agent / 论文' }],
+    ['meta', { property: 'og:description', content: '工业自动化、AI、Agent 与论文精读，附带中英对照翻译与全站目录跳转。' }],
+    ['meta', { property: 'og:url', content: SITE }]
+  ],
+  markdown: {
+    math: true,
+    lineNumbers: true,
+    config(md) {
+      // 中英对照容器：::: en 与 ::: zh，配合主题里的三态切换
+      const makeContainer = (name: string) =>
+        md.use(container, name, {
+          validate: (params: string) => params.trim().split(' ')[0] === name,
+          render: (tokens: any[], idx: number) => {
+            if (tokens[idx].nesting === 1) {
+              return `<div class="lang-block lang-${name}">\n`
+            }
+            return '</div>\n'
+          }
+        })
+      makeContainer('en')
+      makeContainer('zh')
+    }
+  },
+  themeConfig: {
+    logo: '/logo.svg',
+    siteTitle: '无名的知识宝库',
+    nav,
+    sidebar: {
+      '/industrial/': industrialSidebar,
+      '/ai/': aiSidebar,
+      '/agent/': agentSidebar,
+      '/papers/': papersSidebar,
+      '/resources/': resourcesSidebar,
+      '/about/': aboutSidebar
+    },
+    outline: { level: [2, 3], label: '本页目录' },
+    docFooter: { prev: '上一篇', next: '下一篇' },
+    sidebarMenuLabel: '目录',
+    returnToTopLabel: '回到顶部',
+    darkModeSwitchLabel: '深色模式',
+    lightModeSwitchLabel: '浅色模式',
+    lastUpdated: {
+      text: '最近更新',
+      formatOptions: { dateStyle: 'short', timeStyle: 'short' }
+    },
+    editLink: {
+      pattern: 'https://github.com/NcgSlience/NcgSlience.github.io/edit/main/docs/:path',
+      text: '在 GitHub 上编辑此页'
+    },
+    socialLinks: [{ icon: 'github', link: 'https://github.com/NcgSlience' }],
+    footer: {
+      message: '内容以「先看懂、再讲清」为目标 · 采用 CC BY-NC-SA 4.0 许可',
+      copyright: '© 2024-2026 无名 · 本站全部内容免费，无需打赏'
+    },
+    notFound: {
+      title: '页面走丢了',
+      quote: '这条目录还没写，或者地址敲错了。用下面的搜索框找找看？',
+      linkLabel: '回到全站目录',
+      linkText: '全站目录'
+    },
+    search: {
+      provider: 'local',
+      options: {
+        locales: {
+          root: {
+            translations: {
+              button: { buttonText: '搜索文档', buttonAriaLabel: '搜索文档' },
+              modal: {
+                noResultsText: '没有找到相关内容',
+                resetButtonTitle: '清除条件',
+                footer: {
+                  selectText: '选择',
+                  navigateText: '切换',
+                  closeText: '关闭'
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  sitemap: { hostname: SITE },
+  head_: undefined
+})
