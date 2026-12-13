@@ -12,6 +12,26 @@ import {
 
 const SITE = 'https://ncgslience.github.io'
 
+/**
+ * 中文没有空格，默认按空白分词会让整段中文变成一个 token，搜索基本失效。
+ * 这里把中文切成「二字组」（bigram），英文/数字按整词，索引与查询使用同一套规则。
+ */
+function cjkTokenizer(text: string): string[] {
+  const out: string[] = []
+  const re = /[\u4e00-\u9fa5]+|[a-zA-Z0-9]+/g
+  let m: RegExpExecArray | null
+  while ((m = re.exec(text))) {
+    const t = m[0]
+    if (/^[\u4e00-\u9fa5]+$/.test(t)) {
+      if (t.length === 1) out.push(t)
+      else for (let i = 0; i < t.length - 1; i++) out.push(t.slice(i, i + 2))
+    } else {
+      out.push(t.toLowerCase())
+    }
+  }
+  return out
+}
+
 export default defineConfig({
   lang: 'zh-CN',
   title: '无名的知识宝库',
@@ -91,6 +111,16 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+        miniSearch: {
+          options: {
+            tokenize: cjkTokenizer
+          },
+          searchOptions: {
+            fuzzy: 0.2,
+            prefix: true,
+            boost: { title: 4, text: 2, titles: 1 }
+          }
+        },
         locales: {
           root: {
             translations: {
