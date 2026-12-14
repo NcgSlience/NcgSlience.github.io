@@ -69,6 +69,26 @@ export default defineConfig({
         })
       makeContainer('en')
       makeContainer('zh')
+
+      // ```mermaid 代码块 → <Mermaid code="base64" />，由主题组件在客户端渲染
+      md.core.ruler.push('mermaid-block', (state: any) => {
+        for (const token of state.tokens) {
+          if (
+            token.type === 'fence' &&
+            (token.info || '').trim().split(/\s+/)[0] === 'mermaid'
+          ) {
+            const b64 = Buffer.from(token.content, 'utf8').toString('base64')
+            token.type = 'html_block'
+            token.tag = ''
+            token.nesting = 0
+            token.markup = ''
+            token.info = ''
+            token.meta = null
+            token.content = `<Mermaid code="${b64}" />\n`
+          }
+        }
+        return true
+      })
     }
   },
   themeConfig: {

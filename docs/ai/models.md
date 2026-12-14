@@ -45,15 +45,16 @@ description: 看权威榜单选模型，再花一小时用自己的题验证
 
 ## 选型决策树
 
-```
-要不要私有化部署？
-├─ 要 → 看开源权重（Llama / Qwen / DeepSeek / GLM / Mistral）
-│        └─ 显存够吗？7B~14B 单卡，70B 多卡或量化
-└─ 不要 → 用 API
-         ├─ 任务以写代码为主 → SWE-bench + Aider 榜前列
-         ├─ 任务以 Agent 工具调用为主 → BFCL + 长上下文
-         ├─ 任务以中文文档为主 → SuperCLUE + 自己抽 20 篇文档试
-         └─ 成本敏感、量大 → Artificial Analysis 里挑"质量/价格"曲线拐点
+```mermaid
+flowchart TD
+  q{"私有化部署？"}
+  q -->|要| o["开源权重<br/>Llama / Qwen / DeepSeek"]
+  q -->|不要| a["用 API"]
+  o --> o1["显存够吗？<br/>7B~14B 单卡，70B 多卡或量化"]
+  a --> t1["写代码<br/>SWE-bench / Aider"]
+  a --> t2["工具调用<br/>BFCL / 长上下文"]
+  a --> t3["中文文档<br/>SuperCLUE + 自建测试"]
+  a --> t4["成本敏感<br/>Artificial Analysis"]
 ```
 
 ## 一小时自建对比（强烈建议做一次）

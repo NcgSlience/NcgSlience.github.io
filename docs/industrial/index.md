@@ -11,15 +11,23 @@ description: 把电气控制、PLC、供电、拖动、现场总线串成一条�
 
 ## 知识地图
 
-```
-器件与执行            控制核心                系统与集成
-─────────            ─────────              ──────────
-低压电器  ──┐         PLC 原理      ──┐      SCADA / HMI
-接触器/继电器 ├──▶    计算机控制技术  ├──▶    现场总线 / OPC UA
-熔断器/断路器 │        运动控制        │      工业机器人
-传感器      ──┘        DSP / FPGA     ──┘      项目交付与调试
-                              ▲
-                    电力与拖动（供电、电机、变频器）
+```mermaid
+flowchart TD
+  d["器件与执行<br/>低压电器 / 接触器 / 熔断器 / 传感器"]
+  p["电力与拖动<br/>供电 / 电机 / 变频器"]
+  c["控制核心<br/>PLC / 计算机控制 / DSP·FPGA"]
+  s["系统与集成<br/>SCADA / 现场总线 / 机器人"]
+  d --> c
+  p --> c
+  c --> s
+  classDef dev fill:#ecfeff,stroke:#0891b2,color:#164e63;
+  classDef pow fill:#fff7ed,stroke:#ea580c,color:#7c2d12;
+  classDef ctrl fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b;
+  classDef sys fill:#f5f3ff,stroke:#7c3aed,color:#4c1d95;
+  class d dev;
+  class p pow;
+  class c ctrl;
+  class s sys;
 ```
 
 ## 建议阅读顺序

@@ -72,6 +72,23 @@ description: 一句话描述
 
 默认显示"中英对照"。读者切换的偏好存在浏览器 `localStorage` 里。
 
+## 图表（Mermaid 与 SVG）
+
+正文里直接写 `mermaid` 代码块即可，主题会把它转成客户端渲染的流程图，并随深浅色主题重绘：
+
+    ```mermaid
+    flowchart LR
+      A["输入"] --> B["处理"] --> C["输出"]
+    ```
+
+写 Mermaid 的三个注意点：
+
+- 节点文字尽量简短；需要换行用 `<br/>`
+- 文字里有括号、冒号等符号时用引号包起来，例如 `A["成本（元）"]`
+- 渲染失败时会回退显示源码，不会白屏
+
+SVG 配图放在 `docs/public/figures/`，在 Markdown 里用 `![说明](/figures/xxx.svg)` 引用。图由 `tools/make_figures.py` 生成，改完脚本运行 `python tools/make_figures.py` 重新生成。
+
 ## 替换打赏二维码
 
 两张图在 `docs/public/images/donate/wechat.png` 与 `alipay.png`，直接同名覆盖即可（建议 600×780 以上，白色背景）。

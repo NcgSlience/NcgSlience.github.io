@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" role="img"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs><rect x="0" y="0" width="760" height="430" rx="16" fill="#f8fafc"/><rect x="0.75" y="0.75" width="758.5" height="428.5" rx="16" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="70" x2="80" y2="370" stroke="#475569" stroke-width="1.6"/>
+<line x1="80" y1="370" x2="720" y2="370" stroke="#475569" stroke-width="1.6"/>
+<text x="400.0" y="404" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400">电磁转矩 T (N·m)</text>
+<text transform="rotate(-90 30 220.0)" x="30" y="220.0" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400">转速 n (r/min)</text>
+<line x1="80.0" y1="70" x2="80.0" y2="370" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="388" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">0</text>
+<line x1="240.0" y1="70" x2="240.0" y2="370" stroke="#e2e8f0" stroke-width="1"/>
+<text x="240.0" y="388" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">10</text>
+<line x1="400.0" y1="70" x2="400.0" y2="370" stroke="#e2e8f0" stroke-width="1"/>
+<text x="400.0" y="388" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">20</text>
+<line x1="560.0" y1="70" x2="560.0" y2="370" stroke="#e2e8f0" stroke-width="1"/>
+<text x="560.0" y="388" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">30</text>
+<line x1="720.0" y1="70" x2="720.0" y2="370" stroke="#e2e8f0" stroke-width="1"/>
+<text x="720.0" y="388" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">40</text>
+<line x1="80" y1="370.0" x2="720" y2="370.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="374.0" font-size="12" fill="#64748b" text-anchor="end" font-weight="400">0</text>
+<line x1="80" y1="295.0" x2="720" y2="295.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="299.0" font-size="12" fill="#64748b" text-anchor="end" font-weight="400">400</text>
+<line x1="80" y1="220.0" x2="720" y2="220.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="224.0" font-size="12" fill="#64748b" text-anchor="end" font-weight="400">800</text>
+<line x1="80" y1="145.0" x2="720" y2="145.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="149.0" font-size="12" fill="#64748b" text-anchor="end" font-weight="400">1200</text>
+<line x1="80" y1="70.0" x2="720" y2="70.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="72" y="74.0" font-size="12" fill="#64748b" text-anchor="end" font-weight="400">1600</text>
+<polyline points="80.0,88.8 112.0,89.4 144.0,89.9 176.0,90.5 208.0,91.0 240.0,91.6 272.0,92.1 304.0,92.6 336.0,93.2 368.0,93.7 400.0,94.3 432.0,94.8 464.0,95.4 496.0,95.9 528.0,96.5 560.0,97.0 592.0,97.6 624.0,98.1 656.0,98.7 688.0,99.2 720.0,99.8" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<text x="714" y="78.81390593047036" font-size="12" fill="#2563eb" text-anchor="end" font-weight="600">U = 220 V</text>
+<polyline points="80.0,139.9 112.0,140.5 144.0,141.0 176.0,141.6 208.0,142.1 240.0,142.7 272.0,143.2 304.0,143.8 336.0,144.3 368.0,144.9 400.0,145.4 432.0,146.0 464.0,146.5 496.0,147.1 528.0,147.6 560.0,148.2 592.0,148.7 624.0,149.2 656.0,149.8 688.0,150.3 720.0,150.9" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+<text x="714" y="129.93865030674846" font-size="12" fill="#ea580c" text-anchor="end" font-weight="600">U = 180 V</text>
+<polyline points="80.0,191.1 112.0,191.6 144.0,192.2 176.0,192.7 208.0,193.3 240.0,193.8 272.0,194.3 304.0,194.9 336.0,195.4 368.0,196.0 400.0,196.5 432.0,197.1 464.0,197.6 496.0,198.2 528.0,198.7 560.0,199.3 592.0,199.8 624.0,200.4 656.0,200.9 688.0,201.5 720.0,202.0" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+<text x="714" y="181.06339468302656" font-size="12" fill="#059669" text-anchor="end" font-weight="600">U = 140 V</text>
+<circle cx="662.4" cy="98.7" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="654.4" y="84.71449999999999" font-size="12" fill="#334155" text-anchor="end" font-weight="400">额定点 (36.4 N·m, ≈1447 r/min)</text>
+<text x="380.0" y="26" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">调压调速：特性平行下移，斜率由电枢电阻决定</text>
+</svg>

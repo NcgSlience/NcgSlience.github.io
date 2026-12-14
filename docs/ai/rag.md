@@ -19,6 +19,22 @@ RAG 不是唯一选项。三者的分工决定了你该选哪个：
 
 RAG 的隐性价值是**可溯源**：每条结论都能指到原文某一段。工业、医疗、法务场景里，没有引用的答案没人敢用。
 
+```mermaid
+flowchart TD
+  a["文档 / 网页 / 手册"] --> b["解析 → 切分 chunk → embedding"]
+  b --> c[("向量库")]
+  c --> d["混合检索：向量 + BM25"]
+  q["用户问题"] --> d
+  d --> e["重排 rerank"]
+  e --> f["拼接上下文与指令"]
+  f --> g["大模型生成"]
+  g --> h["回答 + 引用"]
+  classDef off fill:#ecfeff,stroke:#0891b2,color:#164e63;
+  classDef on fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b;
+  class a,b,c off;
+  class d,e,f,g,h,q on;
+```
+
 ### 八个步骤
 
 | 步骤 | 做什么 | 常用选择 | 做坏的后果 |

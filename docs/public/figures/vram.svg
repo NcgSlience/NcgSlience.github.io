@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" role="img"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs><rect x="0" y="0" width="760" height="430" rx="16" fill="#f8fafc"/><rect x="0.75" y="0.75" width="758.5" height="428.5" rx="16" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="80" y1="86" x2="80" y2="350" stroke="#475569" stroke-width="1.6"/>
+<line x1="80" y1="350" x2="730" y2="350" stroke="#475569" stroke-width="1.6"/>
+<text x="405.0" y="390" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400">模型参数量</text>
+<text transform="rotate(-90 30 218.0)" x="30" y="218.0" font-size="13" fill="#64748b" text-anchor="middle" font-weight="400">显存 (GB)</text>
+<rect x="112.3" y="325.4" width="44" height="24.6" rx="6" fill="#2563eb" opacity="0.92"/>
+<text x="134.33333333333331" y="317.36" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">14</text>
+<rect x="166.3" y="337.7" width="44" height="12.3" rx="6" fill="#0891b2" opacity="0.92"/>
+<text x="188.33333333333331" y="329.68" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">7</text>
+<rect x="220.3" y="343.8" width="44" height="6.2" rx="6" fill="#059669" opacity="0.92"/>
+<text x="242.33333333333331" y="335.84" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">3.5</text>
+<text x="188.33333333333331" y="370" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">7B</text>
+<rect x="329.0" y="300.7" width="44" height="49.3" rx="6" fill="#2563eb" opacity="0.92"/>
+<text x="350.99999999999994" y="292.72" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">28</text>
+<rect x="383.0" y="325.4" width="44" height="24.6" rx="6" fill="#0891b2" opacity="0.92"/>
+<text x="404.99999999999994" y="317.36" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">14</text>
+<rect x="437.0" y="337.7" width="44" height="12.3" rx="6" fill="#059669" opacity="0.92"/>
+<text x="458.99999999999994" y="329.68" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">7</text>
+<text x="404.99999999999994" y="370" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">14B</text>
+<rect x="545.7" y="103.6" width="44" height="246.4" rx="6" fill="#2563eb" opacity="0.92"/>
+<text x="567.6666666666666" y="95.6" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">140</text>
+<rect x="599.7" y="226.8" width="44" height="123.2" rx="6" fill="#0891b2" opacity="0.92"/>
+<text x="621.6666666666666" y="218.8" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">70</text>
+<rect x="653.7" y="288.4" width="44" height="61.6" rx="6" fill="#059669" opacity="0.92"/>
+<text x="675.6666666666666" y="280.4" font-size="12" fill="#334155" text-anchor="middle" font-weight="600">35</text>
+<text x="621.6666666666666" y="370" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="700">70B</text>
+<rect x="560" y="84" width="12" height="12" rx="3" fill="#2563eb"/>
+<text x="576" y="94" font-size="12" fill="#334155" text-anchor="start" font-weight="400">fp16</text>
+<rect x="622" y="84" width="12" height="12" rx="3" fill="#0891b2"/>
+<text x="638" y="94" font-size="12" fill="#334155" text-anchor="start" font-weight="400">int8</text>
+<rect x="684" y="84" width="12" height="12" rx="3" fill="#059669"/>
+<text x="700" y="94" font-size="12" fill="#334155" text-anchor="start" font-weight="400">int4</text>
+<text x="380.0" y="30" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">推理显存：权重占用（不含 KV cache）</text>
+<text x="380.0" y="54" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">权重只是一半：长上下文、高并发更吃 KV cache</text>
+</svg>

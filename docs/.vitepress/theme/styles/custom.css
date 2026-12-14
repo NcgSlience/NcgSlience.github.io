@@ -201,3 +201,47 @@ html[data-lang='both'] .lang-block.lang-en {
     font-size: 34px !important;
   }
 }
+
+/* ========== Mermaid 图表 ========== */
+.mermaid-figure {
+  margin: 22px 0;
+  padding: 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+  overflow-x: auto;
+  text-align: center;
+}
+.mermaid-svg svg {
+  max-width: 100% !important;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.mermaid-figure svg text {
+  font-family: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
+}
+.mermaid-loading {
+  color: var(--vp-c-text-3);
+  font-size: 13px;
+  padding: 18px 0;
+}
+.mermaid-error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-align: left;
+}
+.mermaid-fallback {
+  text-align: left;
+  font-size: 12px;
+}
+
+/* 配图 */
+.vp-doc img {
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+.dark .vp-doc img {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}

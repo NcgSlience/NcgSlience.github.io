@@ -6,6 +6,7 @@ import LangSwitch from './components/LangSwitch.vue'
 import HomeSections from './components/HomeSections.vue'
 import PaperList from './components/PaperList.vue'
 import TocTree from './components/TocTree.vue'
+import Mermaid from './components/Mermaid.vue'
 import './styles/custom.css'
 
 export default {
@@ -20,5 +21,6 @@ export default {
     app.component('HomeSections', HomeSections)
     app.component('PaperList', PaperList)
     app.component('TocTree', TocTree)
+    app.component('Mermaid', Mermaid)
   }
 } satisfies Theme
