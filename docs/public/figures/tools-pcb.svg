@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="778.5" height="418.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="390.0" y="30" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">一块 PCB 上最常见的元件与故障点</text>
+<rect x="40" y="60" width="440" height="310" rx="10" fill="#166534" stroke="#14532d" stroke-width="2"/>
+<rect x="60" y="80" width="400" height="270" rx="6" fill="none" stroke="#22c55e" stroke-width="1" opacity="0.6"/>
+<rect x="200" y="150" width="110" height="90" rx="6" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+<text x="255" y="190" font-size="14" fill="#e2e8f0" text-anchor="middle" font-weight="700">U1</text>
+<text x="255" y="212" font-size="12" fill="#94a3b8" text-anchor="middle" font-weight="400">MCU</text>
+<rect x="90" y="300" width="40" height="20" rx="4" fill="#f1f5f9" stroke="#475569"/>
+<text x="110" y="336" font-size="11" fill="#334155" text-anchor="middle" font-weight="400">电容</text>
+<rect x="150" y="300" width="40" height="20" rx="4" fill="#f1f5f9" stroke="#475569"/>
+<text x="170" y="336" font-size="11" fill="#334155" text-anchor="middle" font-weight="400">电阻</text>
+<rect x="210" y="300" width="40" height="20" rx="4" fill="#f1f5f9" stroke="#475569"/>
+<text x="230" y="336" font-size="11" fill="#334155" text-anchor="middle" font-weight="400">晶振</text>
+<circle cx="130" cy="130" r="16" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<text x="130" y="135" font-size="11" fill="#e2e8f0" text-anchor="middle" font-weight="400">C</text>
+<rect x="360" y="90" width="70" height="30" rx="4" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="395" y="110" font-size="12" fill="#854d0e" text-anchor="middle" font-weight="400">CN1</text>
+<line x1="480" y1="120" x2="510" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="520" y="124" font-size="13" fill="#0f172a" text-anchor="start" font-weight="600">① 电容鼓包/漏液</text>
+<text x="520" y="146" font-size="11" fill="#64748b" text-anchor="start" font-weight="400">电解电容老化，电源带载能力下降</text>
+<line x1="480" y1="190" x2="510" y2="190" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="520" y="194" font-size="13" fill="#0f172a" text-anchor="start" font-weight="600">② 虚焊/连锡</text>
+<text x="520" y="216" font-size="11" fill="#64748b" text-anchor="start" font-weight="400">振动、热胀冷缩后接触不良</text>
+<line x1="480" y1="260" x2="510" y2="260" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="520" y="264" font-size="13" fill="#0f172a" text-anchor="start" font-weight="600">③ 进液腐蚀</text>
+<text x="520" y="286" font-size="11" fill="#64748b" text-anchor="start" font-weight="400">板面发绿、焊点发黑，先清洗再修</text>
+<line x1="480" y1="330" x2="510" y2="330" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="520" y="334" font-size="13" fill="#0f172a" text-anchor="start" font-weight="600">④ 晶振不起振</text>
+<text x="520" y="356" font-size="11" fill="#64748b" text-anchor="start" font-weight="400">负载电容、焊接、晶振本身</text>
+<text x="390" y="400" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">检修顺序：先看外观（鼓包/烧痕/进液）→ 量电源与地 → 量关键点电压 → 上电测波形</text>
+</svg>

@@ -141,11 +141,13 @@ export const toolsSidebar = [
     text: '工具',
     items: [
       { text: '工具总览', link: '/tools/' },
+      { text: '常用仪器清单', link: '/tools/instruments' },
       { text: '万用表', link: '/tools/multimeter' },
       { text: '示波器', link: '/tools/oscilloscope' },
       { text: '接地与绝缘测试', link: '/tools/ground-resistance' },
       { text: '常用元件与晶振', link: '/tools/components' },
-      { text: '电机接线与启动', link: '/tools/motor-wiring' }
+      { text: '电机接线与启动', link: '/tools/motor-wiring' },
+      { text: '常见故障排查', link: '/tools/troubleshooting' }
     ]
   }
 ]
