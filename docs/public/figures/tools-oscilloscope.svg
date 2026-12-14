@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="758.5" height="428.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="380.0" y="32" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">示波器：先调时基与触发，再看波形</text>
+<rect x="40" y="60" width="470" height="300" rx="12" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="70" x2="70" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="120" y1="70" x2="120" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="170" y1="70" x2="170" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="220" y1="70" x2="220" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="270" y1="70" x2="270" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="320" y1="70" x2="320" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="370" y1="70" x2="370" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="420" y1="70" x2="420" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="470" y1="70" x2="470" y2="350" stroke="#1e293b" stroke-width="1"/>
+<line x1="50" y1="80" x2="500" y2="80" stroke="#1e293b" stroke-width="1"/>
+<line x1="50" y1="125" x2="500" y2="125" stroke="#1e293b" stroke-width="1"/>
+<line x1="50" y1="170" x2="500" y2="170" stroke="#1e293b" stroke-width="1"/>
+<line x1="50" y1="215" x2="500" y2="215" stroke="#1e293b" stroke-width="1"/>
+<line x1="50" y1="260" x2="500" y2="260" stroke="#1e293b" stroke-width="1"/>
+<line x1="50" y1="305" x2="500" y2="305" stroke="#1e293b" stroke-width="1"/>
+<polyline points="50,200.0 53,192.5 56,185.2 59,177.9 62,171.0 65,164.4 68,158.1 71,152.4 74,147.2 77,142.6 80,138.6 83,135.4 86,132.9 89,131.2 92,130.2 95,130.0 98,130.7 101,132.1 104,134.3 107,137.3 110,140.9 113,145.3 116,150.2 119,155.8 122,161.8 125,168.3 128,175.1 131,182.2 134,189.6 137,197.0 140,204.5 143,211.9 146,219.2 149,226.3 152,233.0 155,239.4 158,245.4 161,250.8 164,255.6 167,259.9 170,263.4 173,266.2 176,268.2 179,269.5 182,270.0 185,269.7 188,268.6 191,266.7 194,264.0 197,260.6 200,256.5 203,251.8 206,246.5 209,240.7 212,234.4 215,227.6 218,220.6 221,213.4 224,206.0 227,198.5 230,191.0 233,183.7 236,176.5 239,169.6 242,163.1 245,156.9 248,151.3 251,146.2 254,141.7 257,137.9 260,134.8 263,132.5 266,130.9 269,130.1 272,130.1 275,130.9 278,132.5 281,134.8 284,137.9 287,141.7 290,146.2 293,151.3 296,156.9 299,163.1 302,169.6 305,176.5 308,183.7 311,191.0 314,198.5 317,206.0 320,213.4 323,220.6 326,227.6 329,234.4 332,240.7 335,246.5 338,251.8 341,256.5 344,260.6 347,264.0 350,266.7 353,268.6 356,269.7 359,270.0 362,269.5 365,268.2 368,266.2 371,263.4 374,259.9 377,255.6 380,250.8 383,245.4 386,239.4 389,233.0 392,226.3 395,219.2 398,211.9 401,204.5 404,197.0 407,189.6 410,182.2 413,175.1 416,168.3 419,161.8 422,155.8 425,150.2 428,145.3 431,140.9 434,137.3 437,134.3 440,132.1 443,130.7 446,130.0 449,130.2 452,131.2 455,132.9 458,135.4 461,138.6 464,142.6 467,147.2 470,152.4 473,158.1 476,164.4 479,171.0 482,177.9 485,185.2 488,192.5" fill="none" stroke="#22d3ee" stroke-width="3"/>
+<polyline points="50,150 60,150 70,150 80,150 90,150 100,150 110,250 120,250 130,250 140,250 150,250 160,250 170,150 180,150 190,150 200,150 210,150 220,150 230,250 240,250 250,250 260,250 270,250 280,250 290,150 300,150 310,150 320,150 330,150 340,150 350,250 360,250 370,250 380,250 390,250 400,250 410,150 420,150 430,150 440,150 450,150 460,150 470,250 480,250 490,250" fill="none" stroke="#f59e0b" stroke-width="2.5" opacity="0.9"/>
+<text x="60" y="96" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="400">CH1 1V/div  AC耦合</text>
+<text x="60" y="116" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="400">CH2 2V/div  DC耦合</text>
+<text x="60" y="340" font-size="12" fill="#94a3b8" text-anchor="start" font-weight="400">时基 1ms/div  触发 CH1 上升沿 0V</text>
+<text x="640" y="100" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">探头：10×</text>
+<text x="640" y="124" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">带宽 100MHz</text>
+<text x="640" y="148" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">先接地夹</text>
+<text x="640" y="172" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">再碰测试点</text>
+<text x="640" y="210" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">常见测量：</text>
+<text x="640" y="236" font-size="12" fill="#475569" text-anchor="middle" font-weight="400">PWM 占空比/频率</text>
+<text x="640" y="262" font-size="12" fill="#475569" text-anchor="middle" font-weight="400">电源纹波</text>
+<text x="640" y="288" font-size="12" fill="#475569" text-anchor="middle" font-weight="400">过零点/相位</text>
+<text x="640" y="314" font-size="12" fill="#475569" text-anchor="middle" font-weight="400">传感器噪声</text>
+<text x="380" y="392" font-size="12" fill="#b91c1c" text-anchor="middle" font-weight="400">注意：探头接地夹接示波器外壳，不能夹在带电的强电上；用隔离变压器或差分探头</text>
+</svg>

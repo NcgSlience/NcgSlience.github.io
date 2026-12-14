@@ -7,7 +7,8 @@ import {
   agentSidebar,
   papersSidebar,
   resourcesSidebar,
-  aboutSidebar
+  aboutSidebar,
+  toolsSidebar
 } from './data/nav'
 
 const SITE = 'https://ncgslience.github.io'
@@ -100,6 +101,7 @@ export default defineConfig({
       '/ai/': aiSidebar,
       '/agent/': agentSidebar,
       '/papers/': papersSidebar,
+      '/tools/': toolsSidebar,
       '/resources/': resourcesSidebar,
       '/about/': aboutSidebar
     },

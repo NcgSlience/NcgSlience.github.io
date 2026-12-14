@@ -136,6 +136,20 @@ export const resourcesSidebar = [
   }
 ]
 
+export const toolsSidebar = [
+  {
+    text: '工具',
+    items: [
+      { text: '工具总览', link: '/tools/' },
+      { text: '万用表', link: '/tools/multimeter' },
+      { text: '示波器', link: '/tools/oscilloscope' },
+      { text: '接地与绝缘测试', link: '/tools/ground-resistance' },
+      { text: '常用元件与晶振', link: '/tools/components' },
+      { text: '电机接线与启动', link: '/tools/motor-wiring' }
+    ]
+  }
+]
+
 export const aboutSidebar = [
   {
     text: '关于',
@@ -152,6 +166,7 @@ export const nav = [
   { text: 'AI', link: '/ai/', activeMatch: '^/ai/' },
   { text: 'Agent', link: '/agent/', activeMatch: '^/agent/' },
   { text: '论文', link: '/papers/', activeMatch: '^/papers/' },
+  { text: '工具', link: '/tools/', activeMatch: '^/tools/' },
   { text: '资料', link: '/resources/', activeMatch: '^/resources/' },
   {
     text: '关于',
@@ -196,5 +211,13 @@ export const sections = [
     link: '/papers/',
     color: 'purple',
     sidebar: papersSidebar
+  },
+  {
+    key: 'tools',
+    title: '工具',
+    desc: '万用表、示波器、接地电阻测试仪、常用元件、电机接线与启动波形。',
+    link: '/tools/',
+    color: 'teal',
+    sidebar: toolsSidebar
   }
 ]

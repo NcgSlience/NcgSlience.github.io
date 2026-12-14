@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="718.5" height="378.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="360.0" y="32" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">万用表：测什么、接哪里、选什么档</text>
+<rect x="40" y="60" width="250" height="280" rx="18" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<rect x="70" y="80" width="190" height="66" rx="8" fill="#0f172a"/>
+<text x="165" y="122" font-size="26" fill="#4ade80" text-anchor="middle" font-weight="700">12.34 V</text>
+<circle cx="165" cy="220" r="56" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="165" y="215" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">VΩA</text>
+<text x="165" y="236" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400">档位旋钮</text>
+<text x="130" y="320" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400">COM</text>
+<text x="200" y="320" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400">VΩmA</text>
+<text x="165" y="322" font-size="10" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="90" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="120" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="150" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="180" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="210" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="240" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<text x="300" y="270" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="400"></text>
+<rect x="420" y="120" width="60" height="120" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="450" y="185" font-size="20" fill="#854d0e" text-anchor="middle" font-weight="700">U</text>
+<line x1="380" y1="180" x2="420" y2="180" stroke="#dc2626" stroke-width="3"/>
+<line x1="480" y1="180" x2="620" y2="180" stroke="#475569" stroke-width="3"/>
+<rect x="560" y="160" width="70" height="40" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="595" y="186" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">R</text>
+<text x="450" y="290" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">测电压：并联在两端，选 V~ / V=</text>
+<text x="450" y="316" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">测电流：串入回路（断开一点），选 A</text>
+<text x="450" y="342" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">测电阻：断电，选 Ω；通断档会响</text>
+<text x="360" y="368" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">红色表笔接 VΩmA，黑色接 COM；测电流时红笔换到 A 孔</text>
+</svg>

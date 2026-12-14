@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="758.5" height="398.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="380.0" y="32" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">接地电阻测试：三极法接线（E / P / C）</text>
+<rect x="0" y="300" width="760" height="100" fill="#f1f5f9"/>
+<line x1="0" y1="300" x2="760" y2="300" stroke="#94a3b8" stroke-width="2"/>
+<text x="60" y="330" font-size="11" fill="#64748b" text-anchor="start" font-weight="400">地表面</text>
+<rect x="250" y="90" width="170" height="100" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="335" y="125" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="600">接地电阻测试仪</text>
+<text x="335" y="150" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">E   P(S)   C(H)</text>
+<line x1="110" y1="200" x2="110" y2="330" stroke="#475569" stroke-width="3"/>
+<line x1="96" y1="330" x2="124" y2="330" stroke="#475569" stroke-width="3"/>
+<line x1="90" y1="340" x2="130" y2="340" stroke="#475569" stroke-width="3"/>
+<text x="110" y="370" font-size="11" fill="#334155" text-anchor="middle" font-weight="400">E  接地体 / 被测接地装置</text>
+<line x1="400" y1="200" x2="400" y2="330" stroke="#475569" stroke-width="3"/>
+<line x1="386" y1="330" x2="414" y2="330" stroke="#475569" stroke-width="3"/>
+<line x1="380" y1="340" x2="420" y2="340" stroke="#475569" stroke-width="3"/>
+<text x="400" y="370" font-size="11" fill="#334155" text-anchor="middle" font-weight="400">P  电位极 (20m)</text>
+<line x1="640" y1="200" x2="640" y2="330" stroke="#475569" stroke-width="3"/>
+<line x1="626" y1="330" x2="654" y2="330" stroke="#475569" stroke-width="3"/>
+<line x1="620" y1="340" x2="660" y2="340" stroke="#475569" stroke-width="3"/>
+<text x="640" y="370" font-size="11" fill="#334155" text-anchor="middle" font-weight="400">C  电流极 (40m)</text>
+<line x1="250" y1="140" x2="110" y2="210" stroke="#dc2626" stroke-width="2" marker-end="url(#a)"/>
+<line x1="335" y1="190" x2="400" y2="210" stroke="#111827" stroke-width="2" marker-end="url(#a)"/>
+<line x1="420" y1="140" x2="640" y2="210" stroke="#2563eb" stroke-width="2" marker-end="url(#a)"/>
+<text x="620" y="60" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">直线布置：E-P 20m，P-C 20m（P 在中间）</text>
+<text x="380" y="388" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">要求：一般保护接地 ≤ 4Ω，重复接地 ≤ 10Ω，防雷接地按设计；钳形表测的是回路电阻，不可替代三极法</text>
+</svg>

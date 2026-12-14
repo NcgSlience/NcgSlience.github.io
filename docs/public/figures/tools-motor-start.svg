@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="758.5" height="418.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="380.0" y="32" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">不同启动方式的启动电流对比（示意）</text>
+<line x1="80" y1="70" x2="80" y2="330" stroke="#475569" stroke-width="1.5"/>
+<line x1="80" y1="330" x2="720" y2="330" stroke="#475569" stroke-width="1.5"/>
+<text x="400.0" y="364" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">时间 t</text>
+<text transform="rotate(-90 40 200.0)" x="40" y="200.0" font-size="12" fill="#64748b" text-anchor="middle" font-weight="400">电流 I</text>
+<polyline points="80.0,102.5 208.0,102.5 336.0,265.0 592.0,291.0" fill="none" stroke="#dc2626" stroke-width="2.6"/>
+<text x="714" y="96" font-size="12" fill="#dc2626" text-anchor="end" font-weight="600">直接启动（6~7 倍）</text>
+<polyline points="80.0,258.5 293.3333333333333,258.5 325.3333333333333,216.2 421.3333333333333,291.0 592.0,297.5" fill="none" stroke="#f59e0b" stroke-width="2.6"/>
+<text x="714" y="120" font-size="12" fill="#f59e0b" text-anchor="end" font-weight="600">星三角（3 倍 → 切换冲击）</text>
+<polyline points="80.0,297.5 186.66666666666666,248.8 400.0,248.8 549.3333333333334,294.2 677.3333333333333,297.5" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+<text x="714" y="144" font-size="12" fill="#2563eb" text-anchor="end" font-weight="600">软启动（限流斜坡）</text>
+<polyline points="80.0,297.5 144.0,284.5 293.3333333333333,291.0 634.6666666666667,297.5" fill="none" stroke="#16a34a" stroke-width="2.6"/>
+<text x="714" y="168" font-size="12" fill="#16a34a" text-anchor="end" font-weight="600">变频器（低于额定启动）</text>
+<text x="360" y="398" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400">纵轴为额定电流倍数；具体数值与负载、电网容量、变频器参数有关，以实测为准</text>
+</svg>

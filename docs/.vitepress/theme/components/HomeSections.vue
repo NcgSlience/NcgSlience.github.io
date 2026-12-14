@@ -23,11 +23,11 @@ const quick = [
     <div class="home-stat">
       <div><b>{{ totalPages }}</b><span>篇文章</span></div>
       <div><b>{{ papers.length }}</b><span>篇论文精读</span></div>
-      <div><b>4</b><span>大板块</span></div>
+      <div><b>{{ sections.length }}</b><span>个板块</span></div>
     </div>
 
     <div class="home-block-head">
-      <h2>四大板块</h2>
+      <h2>全部板块</h2>
       <a :href="withBase('/toc')">全站目录 →</a>
     </div>
 
@@ -112,12 +112,12 @@ const quick = [
 }
 .home-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 16px;
 }
 @media (min-width: 1200px) {
   .home-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 .home-card {
@@ -142,6 +142,7 @@ const quick = [
 .home-card.violet::before { background: linear-gradient(90deg, #7c3aed, #c4b5fd); }
 .home-card.cyan::before { background: linear-gradient(90deg, #0891b2, #67e8f9); }
 .home-card.purple::before { background: linear-gradient(90deg, #9333ea, #f0abfc); }
+.home-card.teal::before { background: linear-gradient(90deg, #0d9488, #5eead4); }
 .home-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
