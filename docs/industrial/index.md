@@ -11,24 +11,7 @@ description: 把电气控制、PLC、供电、拖动、现场总线串成一条�
 
 ## 知识地图
 
-```mermaid
-flowchart TD
-  d["器件与执行<br/>低压电器 / 接触器 / 熔断器 / 传感器"]
-  p["电力与拖动<br/>供电 / 电机 / 变频器"]
-  c["控制核心<br/>PLC / 计算机控制 / DSP·FPGA"]
-  s["系统与集成<br/>SCADA / 现场总线 / 机器人"]
-  d --> c
-  p --> c
-  c --> s
-  classDef dev fill:#ecfeff,stroke:#0891b2,color:#164e63;
-  classDef pow fill:#fff7ed,stroke:#ea580c,color:#7c2d12;
-  classDef ctrl fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b;
-  classDef sys fill:#f5f3ff,stroke:#7c3aed,color:#4c1d95;
-  class d dev;
-  class p pow;
-  class c ctrl;
-  class s sys;
-```
+![工业自动化知识地图](/figures/knowledge-map.svg)
 
 ## 建议阅读顺序
 
@@ -55,6 +38,4 @@ flowchart TD
 
 - 每篇都尽量给**参数、选型表、接线或报文示例**，而不是只抄定义
 - 考试向的条目会标出"常考"，工作向的会标"现场经验"
-- 旧站迁移过来的笔记会注明「原配图已失效」，并把图里的结论用文字补回来
 
-> 说明：原站 PLC / 供电 / 拖动几篇里的示意图托管在第三方图床，图床已停止服务，图片无法恢复。正文结论已保留。

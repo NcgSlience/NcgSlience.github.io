@@ -187,7 +187,7 @@ html[data-lang='both'] .lang-block.lang-en {
   font-size: 13px;
 }
 .donate-qr-inline img {
-  width: 220px;
+  width: 260px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
 }

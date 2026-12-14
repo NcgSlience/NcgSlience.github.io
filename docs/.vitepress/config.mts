@@ -120,7 +120,7 @@ export default defineConfig({
     socialLinks: [{ icon: 'github', link: 'https://github.com/NcgSlience' }],
     footer: {
       message: '内容以「先看懂、再讲清」为目标 · 采用 CC BY-NC-SA 4.0 许可',
-      copyright: '© 2024-2026 无名 · 本站全部内容免费，无需打赏'
+      copyright: '© 2024-2026 无名'
     },
     notFound: {
       title: '页面走丢了',

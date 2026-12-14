@@ -172,7 +172,7 @@ onBeforeUnmount(() => {
   text-align: center;
 }
 .donate-qr {
-  width: 240px;
+  width: 264px;
   max-width: 100%;
   border-radius: 12px;
   border: 1px solid var(--vp-c-divider);
