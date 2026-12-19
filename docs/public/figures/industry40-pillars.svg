@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="758.5" height="398.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="380.0" y="30" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">工业 4.0 的九大支柱技术</text>
+<rect x="40" y="70" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="150" y="104" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">工业物联网</text>
+<text x="150" y="128" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">IIoT · 设备互联</text>
+<rect x="280" y="70" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="390" y="104" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">大数据与分析</text>
+<text x="390" y="128" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">数据驱动决策</text>
+<rect x="520" y="70" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="630" y="104" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">云计算</text>
+<text x="630" y="128" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">弹性算力与平台</text>
+<rect x="40" y="175" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="150" y="209" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">增材制造</text>
+<text x="150" y="233" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">3D 打印 · 快速原型</text>
+<rect x="280" y="175" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="390" y="209" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">自主机器人</text>
+<text x="390" y="233" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">AGV / 协作机器人</text>
+<rect x="520" y="175" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="630" y="209" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">增强现实</text>
+<text x="630" y="233" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">AR 辅助装配与维修</text>
+<rect x="40" y="280" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="150" y="314" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">仿真与数字孪生</text>
+<text x="150" y="338" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">虚拟调试、预测</text>
+<rect x="280" y="280" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="390" y="314" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">网络安全</text>
+<text x="390" y="338" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">IEC 62443 / 纵深防御</text>
+<rect x="520" y="280" width="220" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="630" y="314" font-size="14" fill="#1e1b4b" text-anchor="middle" font-weight="600">系统集成</text>
+<text x="630" y="338" font-size="11" fill="#475569" text-anchor="middle" font-weight="400">OT 与 IT 打通</text>
+</svg>

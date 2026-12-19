@@ -5,6 +5,12 @@ description: 这个站改过什么，接下来准备写什么
 
 # 更新日志
 
+## v2.5 · 2026-12 · 工业 4.0 专题
+
+- 新增 [工业 4.0 总览](/industrial/industry40)、[IIoT 与边缘数据](/industrial/iiot)、[数字孪生与虚拟调试](/industrial/digital-twin)
+- 新增 4 张示意图：九大支柱、ISA-95 五层、IIoT 数据链路、数字孪生闭环
+- 工业 4.0 页附 Wikimedia Commons 延伸看图链接
+
 ## v2.4 · 2026-12 · 工具板块扩充
 
 - 新增 [常用仪器清单](/tools/instruments)：万用表、钳形表、兆欧表、接地电阻测试仪、示波器、可调电源、信号源、热像仪、相序表、功率计

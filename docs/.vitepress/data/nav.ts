@@ -27,6 +27,14 @@ export const industrialSidebar = [
       { text: '工业机器人与运动控制', link: '/industrial/robotics' }
     ]
   },
+  {
+    text: '工业 4.0',
+    items: [
+      { text: '工业 4.0 总览', link: '/industrial/industry40' },
+      { text: 'IIoT 与边缘数据', link: '/industrial/iiot' },
+      { text: '数字孪生与虚拟调试', link: '/industrial/digital-twin' }
+    ]
+  },
   { text: '实践', items: [{ text: '专业综合实训与项目案例', link: '/industrial/project' }] }
 ]
 

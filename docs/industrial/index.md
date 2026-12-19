@@ -27,6 +27,9 @@ description: 把电气控制、PLC、供电、拖动、现场总线串成一条�
 | 8 | [SCADA / HMI / 组态](/industrial/scada) | 把画面和数据做出来 | 组态技术 |
 | 9 | [DSP](/industrial/dsp) / [FPGA/CPLD](/industrial/pld) | 需要算得快、时序硬的时候 | DSP / EDA |
 | 10 | [项目案例](/industrial/project) | 把上面这些装进一个柜子 | 综合实训 |
+| 11 | [工业 4.0 总览](/industrial/industry40) | 理解 CPS、ISA-95、MES 与 OEE | 智能制造导论 |
+| 12 | [IIoT 与边缘数据](/industrial/iiot) | 数据怎么采、怎么传、怎么保真 | 工业互联网 |
+| 13 | [数字孪生与虚拟调试](/industrial/digital-twin) | 模型如何回到物理世界 | 数字化工厂 |
 
 ## 三句话记住这个板块
 

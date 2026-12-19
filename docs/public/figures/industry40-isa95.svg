@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Inter, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs><rect x="0.75" y="0.75" width="758.5" height="428.5" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/><text x="380.0" y="30" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">从现场到企业：按 ISA-95 分层的制造系统</text>
+<rect x="80" y="64" width="600" height="54" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="180" y="96" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">L4 企业层</text>
+<text x="460" y="96" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">ERP / 经营决策</text>
+<line x1="380" y1="118" x2="380" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="80" y="132" width="600" height="54" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.6"/>
+<text x="180" y="164" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">L3 制造运营层</text>
+<text x="460" y="164" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">MES / APS / WMS / 质量</text>
+<line x1="380" y1="186" x2="380" y2="200" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="80" y="200" width="600" height="54" rx="10" fill="#ecfeff" stroke="#0891b2" stroke-width="1.6"/>
+<text x="180" y="232" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">L2 监控层</text>
+<text x="460" y="232" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">SCADA / HMI / 历史库</text>
+<line x1="380" y1="254" x2="380" y2="268" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="80" y="268" width="600" height="54" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<text x="180" y="300" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">L1 控制层</text>
+<text x="460" y="300" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">PLC / DCS / 运动控制</text>
+<line x1="380" y1="322" x2="380" y2="336" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<rect x="80" y="336" width="600" height="54" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+<text x="180" y="368" font-size="14" fill="#0f172a" text-anchor="middle" font-weight="600">L0 现场层</text>
+<text x="460" y="368" font-size="13" fill="#334155" text-anchor="middle" font-weight="400">传感器 / 执行器 / 仪表</text>
+<text x="380" y="420" font-size="11" fill="#64748b" text-anchor="middle" font-weight="400">数据向上汇总（OPC UA / MQTT / 数据库）、指令向下下达（排产、配方、参数）</text>
+</svg>
